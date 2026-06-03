@@ -2,15 +2,9 @@
 
 ## How do I install these formulae?
 
-`brew install berkcantezcaner/uad-ng/<formula>`
-
-Or `brew tap berkcantezcaner/uad-ng` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "berkcantezcaner/uad-ng"
-brew "<formula>"
+```bash
+brew tap berkctezc/uad-ng
+brew install --cask uad-ng
 ```
 
 ## Documentation
