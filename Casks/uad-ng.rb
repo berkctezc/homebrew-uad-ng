@@ -9,7 +9,7 @@ cask "uad-ng" do
   desc "Android debloating tool (Next Generation)"
   homepage "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation"
 
-  depends_on formula: "android-platform-tools"
+  #depends_on formula: "android-platform-tools"
 
   binary "uad-ng-macos", target: "uad-ng"
 end
